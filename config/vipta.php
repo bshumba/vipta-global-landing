@@ -5,7 +5,7 @@ return [
     'whatsapp_number' => '+12402779367',
     'whatsapp_link' => 'https://wa.me/12402779367',
     'email' => 'info@viptaglobal.com',
-    'warehouse_address' => '20207 Goshen Rd, Gaithersburg, MD 20879',
+    'warehouse_address' => '101 Tiger Way, Boonsboro, MD 21713.',
 
     'services' => [
         [
@@ -26,12 +26,13 @@ return [
     ],
 
     'rates' => [
-        ['item' => 'iPhone 15/14/13', 'rate' => '$50 / unit', 'note' => 'Includes basic insurance'],
-        ['item' => 'MacBook / Laptops', 'rate' => 'From $80', 'note' => 'Based on value and weight'],
-        ['item' => 'Clothing/Shoes', 'rate' => '$15 / kg', 'note' => 'Min charge 1kg'],
-        ['item' => 'Beauty Products', 'rate' => '$18 / kg', 'note' => 'Perfumes restricted by volume'],
-        ['item' => 'Household items', 'rate' => '$12 / kg', 'note' => 'Volumetric weight may apply'],
-        ['item' => 'Engine Parts', 'rate' => 'Quote Basis', 'note' => 'Heavy items discount available'],
+        ['item' => 'High end Phones (iphones, Samsung, Google-pixels)', 'rate' => '$50 / unit', 'note' => ''],
+        ['item' => 'Other General Phones', 'rate' => '$35 + / unit', 'note' => ''],
+        ['item' => 'MacBook / Laptops', 'rate' => 'From $21 or $23 per Kg + Extra $15', 'note' => 'Based on weight'],
+        ['item' => 'Other General Laptops (Dell, HP, etc)', 'rate' => 'From $21 or $23 per Kg + Extra $10', 'note' => 'Based on weight'],
+        ['item' => 'General Goods (above 5Kgs)', 'rate' => '$21 / kg', 'note' => 'Min charge 5kg'],
+        ['item' => 'General Goods (below 5Kgs)', 'rate' => '$23 / kg', 'note' => 'Min charge 1kg'],
+        ['item' => 'TVs (all brands)', 'rate' => '$35 / kg', 'note' => ''],
     ],
 
     'categories' => [
@@ -44,19 +45,15 @@ return [
     'faqs' => [
         [
             'question' => 'How long does shipping take?',
-            'answer' => 'Once your item reaches our Maryland warehouse, it typically takes 7 to 10 working days to arrive in Harare.',
-        ],
-        [
-            'question' => 'Do you offer insurance?',
-            'answer' => 'Yes, we provide basic insurance for all items. High-value electronics such as iPhones and MacBooks have specific insurance tiers for your peace of mind.',
+            'answer' => 'Once your item reaches our Maryland warehouse, it typically takes 7 to 14 working days to arrive in Harare.',
         ],
         [
             'question' => 'Where do I collect my items?',
-            'answer' => 'Items are collected at our safe and secure collection point in Harare. We will notify you via WhatsApp as soon as your package is ready.',
+            'answer' => 'Items are collected at our safe and secure warehouse in Harare. Warehouse2, New Cargo Village, R.G Mugabe Int Airport, Harare.',
         ],
         [
             'question' => 'What is your USA warehouse address?',
-            'answer' => 'Our dedicated warehouse is located at: 20207 Goshen Rd, Gaithersburg, MD 20879.',
+            'answer' => 'Our dedicated USA warehouse is located at: 101 Tiger Way, Boonsboro, MD 21713.',
         ],
     ],
 
@@ -83,15 +80,57 @@ return [
 
     'restricted_items' => [
         [
-            'name' => 'Flammable Liquids',
+            'name' => 'Firearms',
             'category' => 'prohibited',
-            'reason' => 'Strictly forbidden by airline safety regulations, including paint and gasoline.',
+            'reason' => 'Firearms and firearm components are prohibited due to international aviation and customs regulations.',
+            'icon' => 'fa-gun',
+        ],
+        [
+            'name' => 'Perfumes',
+            'category' => 'restricted',
+            'reason' => 'Perfumes often contain flammable alcohol-based substances that are restricted during air transport.',
+            'icon' => 'fa-spray-can-sparkles',
+        ],
+        [
+            'name' => 'Medicines & Supplements',
+            'category' => 'restricted',
+            'reason' => 'Certain medicines and supplements require special documentation, approvals, or may be prohibited by destination country regulations.',
+            'icon' => 'fa-pills',
+        ],
+        [
+            'name' => 'Adult Toys',
+            'category' => 'prohibited',
+            'reason' => 'Adult products may be restricted by customs regulations and import laws in destiny countries.',
+            'icon' => 'fa-box',
+        ],
+        [
+            'name' => 'Alcohol',
+            'category' => 'restricted',
+            'reason' => 'Alcoholic beverages are subject to strict airline, customs, and hazardous goods regulations.',
+            'icon' => 'fa-wine-bottle',
+        ],
+        [
+            'name' => 'Lighters',
+            'category' => 'restricted',
+            'reason' => 'Lighters contain flammable materials and are generally prohibited from air freight shipments.',
             'icon' => 'fa-fire',
         ],
         [
-            'name' => 'Power Banks / Loose Batteries',
+            'name' => 'Spray Cans',
+            'category' => 'prohibited',
+            'reason' => 'Aerosol spray cans are pressurized containers and are classified as dangerous goods for air transport.',
+            'icon' => 'fa-spray-can',
+        ],
+        [
+            'name' => 'Drones',
+            'category' => 'prohibited',
+            'reason' => 'Drones often contain lithium batteries and may require special handling and approval before shipment.',
+            'icon' => 'fa-helicopter',
+        ],
+        [
+            'name' => 'Lithium Batteries',
             'category' => 'restricted',
-            'reason' => 'Must be shipped separately with special handling due to fire risk.',
+            'reason' => 'Items with lithium batteries must be labelled correctly and declared to the airline.',
             'icon' => 'fa-battery-full',
         ],
         [
