@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'USA to Zimbabwe Air Freight | ' . config('vipta.brand_name'))
+@section('title', config('vipta.brand_name'))
 
 @section('content')
 <section id="home" class="hero-section">
